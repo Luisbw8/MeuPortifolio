@@ -5,7 +5,7 @@ import './globals.css'
 
 const inter = Inter({ 
   subsets: ["latin"],
-  variable: "--font-sans"
+  variable: "--Geist Mono', 'Geist Mono Fallback"
 });
 
 export const metadata: Metadata = {

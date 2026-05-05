@@ -2,14 +2,14 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 
 const projects = [
   {
-    title: "E-commerce Platform",
-    description: "Plataforma de e-commerce completa com carrinho, pagamentos e painel administrativo.",
-    tags: ["Next.js", "TypeScript", "Stripe", "PostgreSQL"],
-    link: "#",
+    title: "Gestão Empresarial",
+    description: "Plataforma para gestão de entrega, pedidos, controle de estoque e funcionários de uma empresa",
+    tags: ["Next.js", "TypeScript", "MongoDb","Python","Flask"],
+    link: "https://github.com/Nicolas-End/Gerstor-Estufa",
   },
   {
-    title: "Task Management App",
-    description: "Aplicativo de gerenciamento de tarefas com colaboração em tempo real.",
+    title: "Radar Wave",
+    description: "",
     tags: ["React", "Node.js", "Socket.io", "MongoDB"],
     link: "#",
   },
