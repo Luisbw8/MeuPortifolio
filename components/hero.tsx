@@ -2,7 +2,7 @@ export function Hero() {
   return (
     <section className="min-h-screen flex items-center justify-center pt-20 px-6">
       <div className="max-w-3xl mx-auto text-center">
-        <p className="text-primary text-sm font-medium tracking-wider uppercase mb-4">
+        <p className="text-white text-sm font-medium tracking-wider uppercase mb-4">
           Desenvolvedor de Software
         </p>
         

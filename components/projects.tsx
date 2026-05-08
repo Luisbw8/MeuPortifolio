@@ -9,22 +9,10 @@ const projects = [
   },
   {
     title: "Radar Wave",
-    description: "",
-    tags: ["React", "Node.js", "Socket.io", "MongoDB"],
-    link: "#",
-  },
-  {
-    title: "Dashboard Analytics",
-    description: "Dashboard interativo para visualização de dados e métricas de negócio.",
-    tags: ["React", "D3.js", "Python", "FastAPI"],
-    link: "#",
-  },
-  {
-    title: "Mobile Banking App",
-    description: "Aplicativo bancário mobile com transferências, pagamentos e investimentos.",
-    tags: ["React Native", "TypeScript", "GraphQL"],
-    link: "#",
-  },
+    description: "Site informacional para projeto de Feira de Ciências apresentado em 2024",
+    tags: ["HTML", "CSS", "JavaScript"],
+    link: "https://github.com/Luisbw8/RadarWavee",
+  }
 ]
 
 export function Projects() {
@@ -36,10 +24,10 @@ export function Projects() {
             Portfólio
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Projetos Selecionados
+            Projetos Destacados
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            Uma seleção dos meus trabalhos mais recentes e relevantes.
+          <p className="text-muted-foreground max-w-4xl mx-auto">
+            Uma seleção dos meus trabalhos mais recentes e relevantes:
           </p>
         </div>
         

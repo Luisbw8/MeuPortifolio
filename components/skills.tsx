@@ -5,11 +5,11 @@ const skillCategories = [
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Python", "PostgreSQL", "MongoDB", "GraphQL"],
+    skills: ["Node.js", "Python", "MongoDB", "Java"],
   },
   {
     title: "Ferramentas",
-    skills: ["Git", "Docker", "AWS", "Vercel", "Figma"],
+    skills: ["Git", "Docker", "Vercel", "CorelDraw"],
   },
 ]
 
