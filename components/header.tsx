@@ -13,8 +13,8 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <nav className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
-        <Link href="/" className="text-xl font-medium text-foreground hover:text-red-400 transition-colors">
-          Luis Barcelos
+        <Link href="/" className="text-2xl font-medium text-foreground hover: transition-colors">
+          Luis <span className="text-blue-400">Barcelos</span>
         </Link>
 
         <ul className="hidden md:flex items-center gap-8">
@@ -24,15 +24,14 @@ export function Header() {
                 href={item.href}
                 className="
              relative
-             font-bold
-  text-lg
+  text-2xl
   text-transparent
   bg-clip-text
   bg-no-repeat
   bg-gradient-to-r
-  from-red-400
-  to-red-800
-
+  from-blue-400
+  to-blue-800
+  
   [background-size:0%_100%]
   hover:[background-size:100%_100%]
 
@@ -43,7 +42,7 @@ export function Header() {
   duration-700
   ease-in-out
 
-  after:bg-red-400
+  after:bg-blue-400
   after:transition-all
   after:duration-500
   hover:after:w-full">

@@ -1,31 +1,27 @@
 export function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center pt-20 px-6">
-      <div className="max-w-3xl mx-auto text-center">
-        <p className="text-white text-sm font-medium tracking-wider uppercase mb-4">
-          Desenvolvedor de Software
-        </p>
+    <section className="min-h-screen flex item-center justify-left relative left-[190px] pt-20 px-6 relative top-[230px]">
+      <div className="max-w-3xl text-left">
         
-        <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight text-balance">
-          Luis Barcelos
+        
+        <h1 className="space=between text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight text-balance">
+          Olá, eu sou <br/><span className="text-blue-400">Luis Barcelos ;)</span>
         </h1>
         
-        <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed text-pretty">
-          Construindo experiências digitais com foco em performance, 
-          acessibilidade e design elegante. Apaixonado por transformar 
-          ideias em código limpo e funcional.
+        <p className="text-2xl md:text-xl text-muted-foreground max-w-2xl mb-10 leading-relaxed text-pretty">
+          Desenvolvedor Front-End | NextJs | ReactJs | NodeJs
         </p>
         
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div className="flex flex-col sm:flex-row gap-4">
           <a
             href="#projetos"
-            className="px-8 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:opacity-90 transition-opacity"
+            className="px-8 py-3 bg-primary text-primary-foreground font-medium rounded-xl hover:opacity-90 transition-opacity"
           >
             Ver Projetos
           </a>
           <a
             href="#contato"
-            className="px-8 py-3 border border-border text-foreground font-medium rounded-lg hover:bg-secondary transition-colors"
+            className="px-8 py-3 border border-border text-foreground font-medium rounded-xl hover:bg-secondary transition-colors"
           >
             Entrar em Contato
           </a>
