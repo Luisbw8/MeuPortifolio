@@ -6,7 +6,7 @@ export function Footer() {
           {new Date().getFullYear()} Luis Barcelos. Todos os direitos reservados.
         </p>
         <p className="text-sm text-muted-foreground">
-          Feito com Next.js e Tailwind CSS
+          Feito com Next.js e TypeScript
         </p>
       </div>
     </footer>

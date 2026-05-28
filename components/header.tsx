@@ -25,6 +25,7 @@ export function Header() {
                 className="
              relative
   text-2xl
+  font-medium
   text-transparent
   bg-clip-text
   bg-no-repeat

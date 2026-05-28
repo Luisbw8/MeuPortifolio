@@ -1,42 +1,33 @@
 export function About() {
   return (
-    <section id="sobre" className="py-24 px-6">
+    <section id="sobre">
       <div className="max-w-5xl mx-auto">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-primary text-sm font-medium tracking-wider uppercase mb-4">
-              Sobre Mim
-            </p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-              Transformando ideias em realidade digital
+              Sobre mim
             </h2>
-            <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
               <p>
-                Sou um desenvolvedor apaixonado por criar soluções web modernas e 
-                eficientes. Com experiência em desenvolvimento front-end e back-end, 
-                busco sempre entregar produtos de alta qualidade.
+                Sou estudante de Ciência da Computação e desenvolvedor apaixonado por tecnologia,
+                focado na criação de aplicações web modernas, funcionais e bem estruturadas.
+                Tenho experiência com JavaScript, TypeScript, Node.js, Tailwind CSS e conhecimentos em Java.
               </p>
+
               <p>
-                Meu foco está em escrever código limpo, seguir as melhores práticas 
-                e criar interfaces que proporcionem excelentes experiências aos usuários.
+                Gosto de transformar ideias em projetos reais, sempre buscando escrever código limpo,
+                aprender novas tecnologias e evoluir minhas habilidades no desenvolvimento front-end e back-end.
+                Atualmente também desenvolvo projetos pessoais utilizando Next.js, Tailwind e shadcn/ui.
               </p>
+
               <p>
-                Quando não estou codando, gosto de explorar novas tecnologias, 
-                contribuir para projetos open source e compartilhar conhecimento 
-                com a comunidade.
+                Sou uma pessoa comunicativa, pró-ativa e dedicada, sempre em busca de novos desafios
+                e oportunidades para crescer profissionalmente na área de desenvolvimento de software.
               </p>
-            </div>
+            </div>      
           </div>
-          
-          <div className="relative">
-            <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/20 to-secondary overflow-hidden">
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-32 h-32 rounded-full bg-primary/30 flex items-center justify-center">
-                  <span className="text-5xl font-bold text-primary">LB</span>
-                </div>
-              </div>
-            </div>
-          </div>
+
+
         </div>
       </div>
     </section>
