@@ -2,88 +2,134 @@
 @tailwind components;
 @tailwind utilities;
 
-
 :root {
   --background: oklch(18.918% 0.02566 256.52);
   --foreground: oklch(100% 0.00011 271.152);
+
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
+
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
+
   --primary: oklch(0.205 0 0);
   --primary-foreground: oklch(0.985 0 0);
+
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
+
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
+
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
+
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
+
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
+
   --radius: 0.625rem;
 }
 
 .dark {
   --background: oklch(100% 0.00011 271.152);
   --foreground: oklch(0% 0 0);
+
   --card: oklch(0% 0 0);
   --card-foreground: oklch(0.985 0 0);
+
   --popover: oklch(0.145 0 0);
   --popover-foreground: oklch(0.985 0 0);
+
   --primary: oklch(0.985 0 0);
   --primary-foreground: oklch(0.205 0 0);
+
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
+
   --muted: oklch(0.269 0 0);
   --muted-foreground: oklch(0.708 0 0);
+
   --accent: oklch(0.269 0 0);
   --accent-foreground: oklch(0.985 0 0);
+
   --border: oklch(0.269 0 0);
   --input: oklch(0.269 0 0);
   --ring: oklch(0.439 0 0);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-}
-.animate-typingSequence{
-  width:0;
+.glow-border {
+  position: relative;
   overflow: hidden;
-  white-space:nowrap;
+  transition: box-shadow 0.4s ease;
+}
+
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  opacity: 0;
+  border-radius: 1rem;
+  background: conic-gradient(
+    from 0deg,
+    #60a5fa,
+    transparent,
+    #60a5fa
+  );
+}
+
+.glow-border:hover {
+  box-shadow:
+    0 0 20px rgba(96, 165, 250, 0.4),
+    0 0 40px rgba(96, 165, 250, 0.2);
+}
+
+.glow-border:hover::before {
+  opacity: 1;
+  animation: rotateGlow 4s linear infinite;
+}
+
+.glow-border::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background-color: var(--background);
+  border-radius: 1rem;
+}
+
+.glow-border > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes rotateGlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-typingSequence {
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
   border-right: 3px solid #60a5fa;
 
-  animation: 
-  typing 2s steps(20, end) forwards 0.8s,
-  blink 0.7s infinite;
+  animation:
+    typing 2s steps(20, end) forwards 0.8s,
+    blink 0.7s infinite;
 }
 
 .animate-fadeDelayed {
   opacity: 0;
   animation: fadeUp 0.8s ease forwards;
-  animation-delay:3s;
+  animation-delay: 3s;
 }
 
 @keyframes typing {
@@ -96,22 +142,21 @@
   }
 }
 
-@keyframes fadeUp{
-  from{
+@keyframes fadeUp {
+  from {
     opacity: 0;
     transform: translateY(10px);
   }
-  to{
+
+  to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-
-/* Base styles */
 @layer base {
   * {
-     border-color: var(--border);
+    border-color: var(--border);
     outline-color: var(--ring);
   }
 

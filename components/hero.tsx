@@ -68,7 +68,7 @@ export function Hero() {
 </a>
 {/*Contatos*/}
   <a
-  href="#projetos"
+  href="#contato"
   className="
     relative overflow-hidden
     px-8 py-3
@@ -110,11 +110,12 @@ export function Hero() {
       </div>
     </div>
 
-    <div className="animate-fadeDelayed w-full flex justify-center  ">
-    <div className=" w-full max-w-xl transition hover:scale-110 duration-500">
+    <div className="group animate-fadeDelayed w-full flex justify-center ">
+      <div className="glow-border relative w-full max-w-xl rounded-2xl p-[2px]">
+    <div className="bg=background rounded-2xl ">
       <CodeBlock />
     </div></div>
-
+</div>
   </div>
 </section>
   )

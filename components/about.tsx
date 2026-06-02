@@ -1,12 +1,17 @@
 export function About() {
   return (
-    <section id="sobre">
-      <div className="max-w-5xl mx-auto">
+    <section id="sobre" className="py-20">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
+
+          
+
+          {/* Texto */}
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
               Sobre mim
             </h2>
+
             <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
               <p>
                 Sou estudante de Ciência da Computação e desenvolvedor apaixonado por tecnologia,
@@ -24,12 +29,26 @@ export function About() {
                 Sou uma pessoa comunicativa, pró-ativa e dedicada, sempre em busca de novos desafios
                 e oportunidades para crescer profissionalmente na área de desenvolvimento de software.
               </p>
-            </div>      
+            </div>
           </div>
 
+          {/* Imagem */}
+          <div className="flex justify-center">
+            <img
+              src="/FotoLuis.jpeg"
+              alt="Foto Luis Octávio"
+              className="
+                w-80 h-80
+                object-cover
+                rounded-full
+                border 5px border-white-500/20
+                shadow-lg
+              "
+            />
+          </div>
 
         </div>
       </div>
     </section>
-  )
+  );
 }
