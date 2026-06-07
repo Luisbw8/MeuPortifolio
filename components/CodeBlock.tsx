@@ -1,7 +1,11 @@
+/* eslint-disable react/no-unescaped-entities */
+
+/*regra para desabilitar o ESLINTaspas nessa pagina  */
 "use client"
 
 export function CodeBlock() {
   return (
+    <div>
 <div className="relative">
   <div className="code-glow absolute inset-0 rounded-lg" />
 
@@ -92,5 +96,6 @@ export function CodeBlock() {
     </div>
   </div>
 </div>
-  )
+</div>
+  );
 }

@@ -2,65 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
+/* 1. Variáveis Globais e Configurações Base */
 :root {
-  --background: oklch(18.918% 0.02566 256.52);
-  --foreground: oklch(100% 0.00011 271.152);
-
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-
+  --background: 18.918% 0.02566 256.52;
+  --foreground: 100% 0.00011 271.152;
+  --card: 100% 0 0;
+  --card-foreground: 14.5% 0 0;
+  --popover: 100% 0 0;
+  --popover-foreground: 14.5% 0 0;
+  --primary: 20.5% 0 0;
+  --primary-foreground: 98.5% 0 0;
+  --secondary: 97% 0 0;
+  --secondary-foreground: 20.5% 0 0;
+  --muted: 97% 0 0;
+  --muted-foreground: 55.6% 0 0;
+  --accent: 97% 0 0;
+  --accent-foreground: 20.5% 0 0;
+  --destructive: 57.7% 0.245 27.325;
+  --destructive-foreground: 57.7% 0.245 27.325;
+  --border: 92.2% 0 0;
+  --input: 92.2% 0 0;
+  --ring: 70.8% 0 0;
   --radius: 0.625rem;
 }
 
 .dark {
-  --background: oklch(100% 0.00011 271.152);
-  --foreground: oklch(0% 0 0);
-
-  --card: oklch(0% 0 0);
-  --card-foreground: oklch(0.985 0 0);
-
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
+  --background: 100% 0.00011 271.152;
+  --foreground: 0% 0 0;
+  --card: 0% 0 0;
+  --card-foreground: 98.5% 0 0;
+  --popover: 14.5% 0 0;
+  --popover-foreground: 98.5% 0 0;
+  --primary: 98.5% 0 0;
+  --primary-foreground: 20.5% 0 0;
+  --secondary: 26.9% 0 0;
+  --secondary-foreground: 98.5% 0 0;
+  --muted: 26.9% 0 0;
+  --muted-foreground: 70.8% 0 0;
+  --accent: 26.9% 0 0;
+  --accent-foreground: 98.5% 0 0;
+  --border: 26.9% 0 0;
+  --input: 26.9% 0 0;
+  --ring: 43.9% 0 0;
 }
 
+@layer base {
+  * {
+    border-color: oklch(var(--border));
+    outline-color: oklch(var(--ring));
+  }
+
+  body {
+    background-color: oklch(var(--background));
+    color: oklch(var(--foreground));
+  }
+}
+
+/* 2. Efeito Glow Border */
 .glow-border {
   position: relative;
   overflow: hidden;
@@ -96,7 +94,7 @@
   content: "";
   position: absolute;
   inset: 2px;
-  background-color: var(--background);
+  background-color: oklch(var(--background));
   border-radius: 1rem;
 }
 
@@ -105,22 +103,12 @@
   z-index: 1;
 }
 
-@keyframes rotateGlow {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
-}
-
+/* 3. Utilitários de Animação */
 .animate-typingSequence {
   width: 0;
   overflow: hidden;
   white-space: nowrap;
   border-right: 3px solid #60a5fa;
-
   animation:
     typing 2s steps(20, end) forwards 0.8s,
     blink 0.7s infinite;
@@ -130,6 +118,17 @@
   opacity: 0;
   animation: fadeUp 0.8s ease forwards;
   animation-delay: 3s;
+}
+
+/* 4. Keyframes */
+@keyframes rotateGlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes typing {
@@ -154,13 +153,8 @@
   }
 }
 
-@layer base {
-  * {
-    border-color: var(--border);
-    outline-color: var(--ring);
-  }
-
-  body {
-    @apply bg-background text-foreground;
+@keyframes blink {
+  50% {
+    border-color: transparent;
   }
 }
