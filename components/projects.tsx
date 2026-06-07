@@ -1,5 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 
+import Reveal from "./ui/reveal";
 const projects = [
   {
     title: "Gestão Empresarial",
@@ -17,6 +18,7 @@ const projects = [
 
 export function Projects() {
   return (
+    <Reveal>
     <section id="projetos" className="py-24 px-6 bg-card">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
@@ -69,6 +71,6 @@ export function Projects() {
           ))}
         </div>
       </div>
-    </section>
+    </section></Reveal>
   )
 }

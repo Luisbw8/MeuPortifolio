@@ -1,7 +1,9 @@
 import { CodeBlock } from "./CodeBlock";
 
+import Reveal from "./ui/reveal";
 export function Hero() {
   return (
+    <Reveal>
     <section className="min-h-[85vh] flex items-center justify-start pt-20 px-6 relative">
   {/* Ajustamos o container principal para flex horizontal em telas grandes (lg) */}
   <div className="max-w-7xl w-full mx-auto flex flex-col lg:flex-row items-center justify-between gap-12">
@@ -117,6 +119,6 @@ export function Hero() {
     </div></div>
 </div>
   </div>
-</section>
+</section></Reveal>
   )
 }

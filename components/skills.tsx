@@ -1,3 +1,5 @@
+
+import Reveal from "./ui/reveal";
 const skillCategories = [
   {
     title: "Frontend",
@@ -15,6 +17,7 @@ const skillCategories = [
 
 export function Skills() {
   return (
+    <Reveal>
     <section id="habilidades" className="py-24 px-6">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
@@ -50,6 +53,6 @@ export function Skills() {
           ))}
         </div>
       </div>
-    </section>
+    </section></Reveal>
   )
 }
