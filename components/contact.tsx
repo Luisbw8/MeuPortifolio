@@ -9,17 +9,49 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 
 export function Contact() {
+
+  const [loading, setLoading] = useState(false);
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: "",
-  })
+  })  
+  const handleSubmit = async (e: React.FormEvent) => {
+  e.preventDefault()
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    // Handle form submission
-    console.log("Form submitted:", formData)
+  setLoading(true)
+
+  try {
+    const response = await fetch("/api/contact", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(formData),
+    })
+
+    const data = await response.json()
+
+    if (!response.ok) {
+      throw new Error(data.error)
+    }
+
+    alert("Mensagem enviada com sucesso!")
+
+    setFormData({
+      name: "",
+      email: "",
+      message: "",
+    })
+  } catch (error) {
+    console.error(error)
+
+    alert("Erro ao enviar mensagem.")
+  } finally {
+    setLoading(false)
   }
+}
 
   return (
     <Reveal>
@@ -85,9 +117,13 @@ export function Contact() {
             />
           </div>
           
-          <Button type="submit" className="w-full md:w-auto px-8 border">
-            Enviar Mensagem
-          </Button>
+          <button 
+          type="submit"
+          disabled={loading}
+          className="w-full md:w-auto px-8 border"
+          >
+            {loading ? "Enviando.. " : "Enviar Mensagem"}
+          </button>
         </form>
         
         <div className="mt-16 pt-12 border-t border-border">

@@ -56,11 +56,11 @@ export function Projects() {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 ">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 text-xs font-medium bg-secondary text-secondary-foreground rounded-full"
+                      className="px-3 py-1 text-xs font-medium bg-blue-950 text-secondary-foreground  rounded-full"
                     >
                       {tag}
                     </span>
