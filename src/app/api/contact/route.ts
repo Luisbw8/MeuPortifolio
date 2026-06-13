@@ -16,6 +16,7 @@ export async function POST(request: Request){
         await resend.emails.send({
             from: "Portfolio <onboarding@resend.dev>",
             to: ["luisoctaviobarcelos7@gmail.com"],
+            replyTo: email,
             subject:`Novo contato de ${name}`,
             html: `
             <h2>Novo contato pelo Portfólio</h2>
