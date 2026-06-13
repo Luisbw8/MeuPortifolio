@@ -1,36 +1,153 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Meu Portfólio
 
-## Getting Started
+Bem-vindo ao meu portfólio!
 
-First, run the development server:
+Este projeto foi desenvolvido para apresentar minha trajetória como desenvolvedor, minhas habilidades técnicas, projetos e formas de contato, reunindo tudo em uma experiência moderna, responsiva e intuitiva.
+
+## ✨ Sobre o Projeto
+
+Este portfólio foi construído com foco em:
+
+* Performance
+* Responsividade
+* Acessibilidade
+* Experiência do Usuário (UX)
+* Design Moderno
+* Boas Práticas de Desenvolvimento
+
+O objetivo é demonstrar minhas competências técnicas através de uma aplicação real, utilizando tecnologias amplamente adotadas pelo mercado.
+
+---
+
+## 🧠 Tecnologias Utilizadas
+
+### Front-End
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* shadcn/ui
+
+### Back-End & Integrações
+
+* API Routes (Next.js)
+* Resend (Contato por E-mail)
+
+### Deploy
+
+* Vercel
+
+---
+
+## 🎨 Recursos
+
+✔ Interface moderna e responsiva
+
+✔ Animações suaves durante a navegação
+
+✔ Scroll Reveal Effects
+
+✔ Design otimizado para desktop e mobile
+
+✔ Apresentação de projetos
+
+✔ Seção de habilidades técnicas
+
+✔ Formulário de contato funcional
+
+✔ Integração com e-mail
+
+✔ Código desenvolvido com TypeScript
+
+---
+
+## 📂 Estrutura do Projeto
+
+```bash
+src/
+├── app/
+├── components/
+├── lib/
+│   ├── config/
+│   ├── controller/
+│   ├── services/
+│   └── ts/
+├── public/
+└── styles/
+```
+
+---
+
+## 🛠️ Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/Luisbw8/MeuPortifolio.git
+```
+
+Acesse a pasta:
+
+```bash
+cd MeuPortifolio
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🌐 Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A aplicação está preparada para deploy na plataforma Vercel.
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📈 Principais Competências Demonstradas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Desenvolvimento Front-End Moderno
+* Componentização
+* Responsividade
+* Consumo de APIs
+* Integração de Serviços
+* TypeScript
+* UI/UX
+* Organização de Código
+* Versionamento com Git
+* Deploy Contínuo
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔑 Palavras-chave
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js • React • TypeScript • JavaScript • Tailwind CSS • shadcn/ui • Front-End • Full Stack • Node.js • Java • API REST • Responsividade • UI Design • UX Design • Web Development • Performance • SEO • Deploy • Vercel • Git • GitHub • Desenvolvimento de Sistemas
+
+---
+
+## 👨‍💻 Autor
+
+Luis Octávio Barcelos
+
+Estudante de Ciência da Computação e desenvolvedor em constante evolução, buscando criar soluções modernas, eficientes e focadas na experiência do usuário.
+
+### Contato
+
+* [LinkedIn](https://www.linkedin.com/in/luis-oct%C3%A1vio-barcelos-485865350/)
+* [github/](https://github.com/Luisbw8)
+* luisoctaviobarcelos7@gmail.com
+
+Sinta-se à vontade para explorar os projetos, contribuir ou entrar em contato.
