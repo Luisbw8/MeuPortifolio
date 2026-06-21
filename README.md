@@ -64,17 +64,17 @@ O objetivo é demonstrar minhas competências técnicas através de uma aplicaç
 
 ## 📂 Estrutura do Projeto
 
-```bash
-src/
-├── app/
-├── components/
-├── lib/
-│   ├── config/
-│   ├── controller/
-│   ├── services/
-│   └── ts/
-├── public/
-└── styles/
+```bash├── 📁 components/
+│   ├── 📁 ui/
+├── 📁 hooks/
+├── 📁 node_modules/
+├── 📁 public/
+└── 📁 src/
+    └── 📁 app/
+        ├── 📁 api/
+        │   └── 📁 contact/
+        ├── 📁 lib/
+
 ```
 
 ---
